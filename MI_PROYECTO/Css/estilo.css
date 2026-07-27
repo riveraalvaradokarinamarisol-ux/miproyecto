@@ -1,0 +1,151 @@
+/* css/estilo.css - CSS unificado */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header & Nav */
+.main-header {
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #ffb703;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 1.8rem;
+}
+
+.logo span {
+    color: #ffb703;
+    /* Color de acento */
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #ffb703;
+    border-bottom: 2px solid #ffb703;
+    padding-bottom: 4px;
+}
+
+/* Contenido */
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    flex: 1;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: #1e1e1e;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    color: #ffb703;
+    font-size: 1.2rem;
+}
+
+/* Grid para Productos y Servicios */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.card {
+    background: #1e1e1e;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+.card h3 {
+    color: #ffb703;
+    margin-bottom: 0.5rem;
+}
+
+/* Formulario */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 500px;
+    background: #1e1e1e;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 1.5rem auto 0;
+    border: 1px solid #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    background-color: #2b2b2b;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    background-color: #ffb703;
+    color: #000;
+    font-weight: bold;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #fb8500;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #0d0d0d;
+    color: #888;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    border-top: 1px solid #222;
+}
